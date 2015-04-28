@@ -1,4 +1,4 @@
-# Kpopn 文章 FB like 數異常探討
+# FB like 數異常探討
 
 問題
 -----
